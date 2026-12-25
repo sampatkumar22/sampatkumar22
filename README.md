@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there, I'm SampatKumar 👋
 
-<!--
-**sampatkumar22/sampatkumar22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Information Science & Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm an Information Science and Engineering student passionate about software development, Python programming, Artificial Intelligence, and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Pursuing B.E. in Information Science & Engineering.
+- 💻 Interested in Python, Web Development, AI & Machine Learning.
+- 🌱 Currently improving my programming and development skills.
+- 🚀 Building real-world projects and exploring new technologies.
+- 🎯 Goal: Become a skilled software developer.
+
+### 🛠️ Technical Skills
+
+- **Programming:** Python, JavaScript
+- **Web Technologies:** HTML, CSS
+- **Databases:** MySQL, MongoDB
+- **Tools:** VS Code, Google Colab
+- **Core Subjects:** DBMS
+
+### 🚀 Featured Project
+
+**AWS-Based Crop Recommendation System**
+
+An intelligent agriculture-based project that uses machine learning to recommend suitable crops based on soil nutrients and environmental conditions.
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/sampatkumar22
+- LinkedIn: https://www.linkedin.com/in/sampat-kuntoji-184219320/
+
+---
+
+⭐ Thanks for visiting my profile!
