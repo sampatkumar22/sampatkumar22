@@ -24,11 +24,7 @@ Welcome to my GitHub profile! I'm an Information Science and Engineering student
   <img src="https://skillicons.dev/icons?i=python,javascript,html,css,mysql,mongodb,vscode,github" />
 </p>
 
-### 🚀 Featured Project
-
-**AWS-Based Crop Recommendation System**
-
-An intelligent agriculture-based project that uses machine learning to recommend suitable crops based on soil nutrients and environmental conditions.
+---
 
 
 ---
@@ -39,11 +35,8 @@ An intelligent agriculture-based project that uses machine learning to recommend
   <a href="https://github.com/sampatkumar22">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/sampat-kuntoji-184219320/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="YOUR_LEETCODE_URL">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
 </p>
 
