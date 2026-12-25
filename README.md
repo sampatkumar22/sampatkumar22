@@ -37,4 +37,21 @@ An intelligent agriculture-based project that uses machine learning to recommend
 
 ---
 
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sampatkumar22&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sampatkumar22&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sampatkumar22&theme=tokyonight&hide_border=true" />
+</p>
+
+
 ⭐ Thanks for visiting my profile!
