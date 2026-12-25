@@ -18,6 +18,12 @@ Welcome to my GitHub profile! I'm an Information Science and Engineering student
 - **Tools:** VS Code, Google Colab
 - **Core Subjects:** DBMS
 
+<h3 align="left">🧰 Languages and Tools</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,javascript,html,css,mysql,mongodb,vscode,github" />
+</p>
+
 ### 🚀 Featured Project
 
 **AWS-Based Crop Recommendation System**
