@@ -65,4 +65,25 @@ An intelligent agriculture-based project that uses machine learning to recommend
 </p>
 
 
+## 🚀 Featured Projects
+
+### 🌱 AWS-Based Crop Recommendation System
+
+An intelligent agriculture solution that uses Machine Learning to recommend suitable crops based on soil nutrients and environmental conditions.
+
+**Key Features:**
+- Crop recommendation using Random Forest.
+- Crop yield prediction.
+- Crop price prediction.
+- Flask-based backend.
+- MySQL database integration.
+- Live weather integration.
+
+**Technologies Used:**
+Python | Flask | Machine Learning | Random Forest | MySQL | AWS
+
+🔗 [View Project on GitHub](https://github.com/sampatkumar22/AWS-Crop-Recommendation-System)
+
+---
+
 ⭐ Thanks for visiting my profile!
